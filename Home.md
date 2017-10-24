@@ -19,7 +19,7 @@ Welcome to the start of the collaboration efforts of making https://howtoadhd.co
 * memcached
 * phpmyadmin
 * nginx
-8. Run ```docker ps -a``` and ensure the output looks similar to this:
+8. Run ```docker ps -a``` and ensure the output looks similar to this: Once this is all built, you should see all the services completely built out and be able to access a blank Wordpress site that we hope to fill up with the important details to allow us to fulfill making our goal possible.
 
 ```CONTAINER ID        IMAGE                             COMMAND                  CREATED             STATUS              PORTS                                      NAMES```
 ```23fa46225411        howtoadhd/howtoadhd.com:nginx     "/start-container"       8 minutes ago       Up 8 minutes        0.0.0.0:80->80/tcp, 0.0.0.0:443->443/tcp   howtoadhd_nginx_1
@@ -32,4 +32,3 @@ bdcd3b1537b7        memcached:latest                  "docker-entrypoint..."   8
 1ac8bd08a036        howtoadhd_fake-ses                "node build/server..."   8 minutes ago       Up 8 minutes        0.0.0.0:4568->4568/tcp                     howtoadhd_fake-ses_1
 6562e39d3ec8        lphoward/fake-s3                  "/usr/local/bin/fa..."   8 minutes ago       Up 8 minutes        0.0.0.0:4569->4569/tcp                     howtoadhd_fake-s3_1
 
-Once this is all built, you should see all the services completely built out and be able to access a blank Wordpress site that we hope to fill up with the important details to allow us to fulfill making our goal possible.
