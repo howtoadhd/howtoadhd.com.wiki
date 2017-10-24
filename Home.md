@@ -7,6 +7,15 @@ Welcome to the start of the collaboration efforts of making https://howtoadhd.co
 * Composer https://getcomposer.org/doc/00-intro.md
 
 ## Building the wordpress site locally
-1. Clone the repo
-2. ```make dev```
-3. Magic
+1. Ensure docker is running ```docker status```
+2. Ensure port 80 is open on your machine.
+3. Clone the repo
+4. ```make dev``` (it follows this: https://github.com/howtoadhd/howtoadhd.com/blob/master/Makefile)
+5. You will be pulling a couple docker images from one of our lead developers, loreleiaurora for php-base and one for mainline-alpine
+6. You machine will start building out all the images for making the website work.
+7. Notables: 
+* fake-ses
+* maria_db
+* memcached
+* phpmyadmin
+* nginx
