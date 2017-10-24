@@ -20,6 +20,7 @@ Welcome to the start of the collaboration efforts of making https://howtoadhd.co
 * phpmyadmin
 * nginx
 8. Run ```docker ps -a``` and ensure the output looks similar to this:
+
 ```CONTAINER ID        IMAGE                             COMMAND                  CREATED             STATUS              PORTS                                      NAMES
 23fa46225411        howtoadhd/howtoadhd.com:nginx     "/start-container"       8 minutes ago       Up 8 minutes        0.0.0.0:80->80/tcp, 0.0.0.0:443->443/tcp   howtoadhd_nginx_1
 ea50620517d4        howtoadhd/howtoadhd.com:queue     "docker-php-entryp..."   8 minutes ago       Up 8 minutes                                                   howtoadhd_queue_1
