@@ -30,6 +30,6 @@ ea50620517d4        howtoadhd/howtoadhd.com:queue     "docker-php-entryp..."   8
 bdcd3b1537b7        memcached:latest                  "docker-entrypoint..."   8 minutes ago       Up 8 minutes        0.0.0.0:11211->11211/tcp                   howtoadhd_memcached_1
 8a7a31becf88        mariadb:latest                    "docker-entrypoint..."   8 minutes ago       Up 8 minutes        0.0.0.0:3306->3306/tcp                     howtoadhd_db_1
 1ac8bd08a036        howtoadhd_fake-ses                "node build/server..."   8 minutes ago       Up 8 minutes        0.0.0.0:4568->4568/tcp                     howtoadhd_fake-ses_1
-6562e39d3ec8        lphoward/fake-s3                  "/usr/local/bin/fa..."   8 minutes ago       Up 8 minutes        0.0.0.0:4569->4569/tcp                     howtoadhd_fake-s3_1```
+6562e39d3ec8        lphoward/fake-s3                  "/usr/local/bin/fa..."   8 minutes ago       Up 8 minutes        0.0.0.0:4569->4569/tcp                     howtoadhd_fake-s3_1
 
 Once this is all built, you should see all the services completely built out and be able to access a blank Wordpress site that we hope to fill up with the important details to allow us to fulfill making our goal possible.
